@@ -17,9 +17,9 @@
     "@forgetful-fish/database": "workspace:*",
     "@forgetful-fish/game-engine": "workspace:*",
     "@forgetful-fish/realtime-contract": "workspace:*",
-    "fastify": "^5.12.3",
-    "ws": "^8.21.3",
-    "zod": "^4.3.6"
+    "fastify": "^5.12.8",
+    "ws": "^8.23.2",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/ws": "^8.18.1",
