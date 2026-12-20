@@ -45,6 +45,7 @@ This runbook covers Forgetful Fish production deploy on the existing `nginx-prox
 
 ## Validate
 
+- Expect several seconds (8s observed) of self-signed certificate errors after containers are recreated, while the ACME companion re-links certs. `scripts/deploy-prod.sh` waits for this before its smoke test.
 - Run smoke test:
   - `./scripts/auth-smoke.sh https://forgetfulfish.com`
 - Email magic-link abuse guard:
